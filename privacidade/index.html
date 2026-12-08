@@ -103,7 +103,7 @@
         <span class="name">Zarpa</span>
       </a>
       <h1>Política de privacidade</h1>
-      <p>Vigente a partir de 2 de novembro de 2026.</p>
+      <p>Vigente a partir de 3 de dezembro de 2026.</p>
     </div>
   </header>
 
@@ -183,26 +183,50 @@
           <td>Gerados automaticamente a cada acesso</td>
           <td>Endereço IP, data e hora, rota acessada e código de resposta, para diagnosticar falhas e proteger o serviço</td>
         </tr>
+        <tr>
+          <td>Registros de uso do aplicativo</td>
+          <td>Gerados pelo aplicativo enquanto você o usa</td>
+          <td>Quais telas são abertas e quais etapas são concluídas (por exemplo, entrar na conta ou terminar o início guiado), com a versão do aplicativo e do sistema, para entender o que funciona e o que melhorar. Depois do login ficam associados à sua conta. Nunca incluem o conteúdo das suas viagens</td>
+        </tr>
+        <tr>
+          <td>Relatos de falha</td>
+          <td>Gerados pelo aplicativo e pelo servidor quando acontece um erro</td>
+          <td>Descrição técnica do erro, tela em que aconteceu, versão do aplicativo e do sistema e modelo do aparelho, para corrigir o problema. Não são associados à sua conta, e e-mails e identificadores são removidos do texto antes de ele ser guardado</td>
+        </tr>
+        <tr>
+          <td>Identificador de avisos do aparelho</td>
+          <td>Gerado pelo sistema do aparelho, somente se você aceitar receber avisos</td>
+          <td>Entregar os avisos da sua viagem neste aparelho. Fica associado à sua conta e não é usado para mais nada</td>
+        </tr>
       </tbody>
     </table>
     <p>
       O Zarpa <strong>não</strong> lê a localização do seu aparelho: as coordenadas que guardamos são
       as dos lugares que você escolhe. Não acessamos contatos, fotos, câmera ou microfone. Não há
-      anúncios, ferramentas de analytics nem rastreamento entre aplicativos.
+      anúncios nem rastreamento entre aplicativos. Os registros de uso e os relatos de falha são
+      próprios: vão somente para o servidor do Zarpa, sem ferramentas de analytics de terceiros e
+      sem identificador de publicidade ou do aparelho.
     </p>
 
     <h2 id="finalidade">3. Para que usamos</h2>
-    <p>Usamos os dados exclusivamente para o funcionamento do aplicativo:</p>
+    <p>Usamos os dados exclusivamente para o funcionamento e a melhoria do aplicativo:</p>
     <ul>
       <li>manter sua conta e sua sessão conectada no aparelho;</li>
       <li>guardar e sincronizar suas viagens entre o aparelho e o servidor;</li>
       <li>buscar lugares e fusos horários dos destinos;</li>
-      <li>diagnosticar erros e proteger o serviço contra abuso.</li>
+      <li>enviar avisos sobre a sua viagem, se você aceitar recebê-los;</li>
+      <li>diagnosticar erros e proteger o serviço contra abuso;</li>
+      <li>entender como o aplicativo é usado, para decidir o que corrigir e o que melhorar.</li>
     </ul>
     <p>
       A base legal é a execução do serviço que você solicitou (art. 7º, V, da LGPD) e, para os
-      registros técnicos, o legítimo interesse em manter o serviço seguro e funcionando
-      (art. 7º, IX). Não usamos seus dados para marketing, perfilamento ou venda a terceiros.
+      registros técnicos, os registros de uso e os relatos de falha, o legítimo interesse em
+      manter o serviço seguro, funcionando e em evolução (art. 7º, IX). Não usamos seus dados
+      para marketing, perfilamento ou venda a terceiros.
+    </p>
+    <p>
+      Os avisos só são enviados com a sua permissão (art. 7º, I), pedida pelo próprio aparelho.
+      Você pode retirá-la quando quiser nos Ajustes do aparelho, em Notificações.
     </p>
 
     <h2 id="terceiros">4. Com quem compartilhamos</h2>
@@ -228,6 +252,16 @@
           <td>Encontrar destinos e locais. A busca é feita pelo nosso servidor, sem identificar você</td>
         </tr>
         <tr>
+          <td>Serviço de push da Expo (650 Industries, Inc.) e Apple Push Notification service (Apple Inc.)</td>
+          <td>O identificador de avisos do aparelho e o texto de cada aviso</td>
+          <td>Entregar os avisos no seu aparelho. Só acontece se você aceitou receber avisos</td>
+        </tr>
+        <tr>
+          <td>Serviço de atualizações da Expo (650 Industries, Inc.)</td>
+          <td>A cada abertura do aplicativo: um código aleatório criado pelo aplicativo para aquela instalação, a versão em uso e o endereço de rede da conexão. Não recebe sua conta nem nada das suas viagens</td>
+          <td>Verificar se há uma correção do aplicativo e baixá-la, sem depender de uma nova versão na loja</td>
+        </tr>
+        <tr>
           <td>Amazon Web Services (AWS)</td>
           <td>Todos os dados acima, armazenados nos servidores do Zarpa</td>
           <td>Hospedagem do servidor e do banco de dados</td>
@@ -242,15 +276,18 @@
       <strong>Leste dos Estados Unidos (Virgínia do Norte)</strong>. Isso é uma transferência
       internacional de dados nos termos do art. 33 da LGPD, feita para um provedor que adota
       cláusulas e padrões de proteção reconhecidos. No seu aparelho, o aplicativo guarda apenas o
-      token da sua sessão, no Keychain do iOS, e uma cópia temporária das viagens para abrir
-      mais rápido.
+      token da sua sessão, no Keychain do iOS, uma cópia temporária das viagens para abrir
+      mais rápido e os registros de uso e relatos de falha que ainda não foram enviados.
     </p>
 
     <h2 id="retencao">6. Por quanto tempo</h2>
     <ul>
       <li><strong>Conta e viagens:</strong> enquanto sua conta existir. Ao excluir a conta, tudo é apagado imediatamente do banco de dados.</li>
       <li><strong>Sessões:</strong> uma sessão vence depois de um ano sem uso ou quando você sai da conta.</li>
+      <li><strong>Identificador de avisos do aparelho:</strong> até você sair da conta ou excluí-la. Se o aplicativo for desinstalado, o identificador deixa de funcionar e não é mais usado.</li>
       <li><strong>Registros técnicos do servidor:</strong> por até 30 dias, e depois são descartados.</li>
+      <li><strong>Registros de uso:</strong> os associados à sua conta ficam enquanto ela existir e são apagados junto com ela. Os enviados enquanto você não está conectado não são ligados a nenhuma conta.</li>
+      <li><strong>Relatos de falha:</strong> não são ligados a nenhuma conta e ficam guardados enquanto forem úteis para corrigir o aplicativo.</li>
     </ul>
     <p>Não mantemos cópias de segurança dos seus dados depois da exclusão da conta.</p>
 
@@ -261,7 +298,8 @@
       <li>Toque em <strong>Excluir conta</strong> e confirme.</li>
     </ol>
     <p>
-      A exclusão apaga sua conta, suas viagens, gastos, listas de bagagem e sessões, e desfaz o
+      A exclusão apaga sua conta, suas viagens, gastos, listas de bagagem, sessões e os registros
+      de uso associados a ela, e desfaz o
       vínculo do Zarpa com seu ID Apple, se você entrou com a Apple. Não dá para desfazer. Se não
       conseguir fazer pelo aplicativo, escreva para
       <a href="mailto:dev@joaobertan.com.br?subject=Exclus%C3%A3o%20de%20conta%20Zarpa">dev@joaobertan.com.br</a>
@@ -306,9 +344,9 @@
 
     <h2 id="mudancas">11. Mudanças nesta política</h2>
     <p>
-      Se o aplicativo passar a tratar dados de outra forma, por exemplo com uma ferramenta de
-      diagnóstico de falhas, esta página será atualizada, a data de vigência no topo mudará e a
-      alteração será informada dentro do aplicativo antes de valer.
+      Se o aplicativo passar a tratar dados de outra forma, por exemplo ao usar um novo serviço
+      de terceiros, esta página será atualizada, a data de vigência no topo mudará e a alteração
+      será informada dentro do aplicativo antes de valer.
     </p>
 
     <h2 id="contato">12. Contato e suporte</h2>
